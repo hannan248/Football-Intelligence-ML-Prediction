@@ -1,0 +1,103 @@
+{
+    "predicted_result": "Home Win",
+    "result_probabilities": {
+        "Home Win": 0.7253125952218954,
+        "Draw": 0.15349466872146172,
+        "Away Win": 0.12119273605664294
+    },
+    "result_probability_percent": {
+        "Home Win": 72.53125952218954,
+        "Draw": 15.349466872146172,
+        "Away Win": 12.119273605664294
+    },
+    "most_probable_score": "2-1",
+    "most_probable_score_probability": 0.08931526902330861,
+    "top_scores": [
+        {
+            "score": "2-1",
+            "home_goals": 2,
+            "away_goals": 1,
+            "probability": 0.08931526902330861,
+            "probability_percent": 8.93152690233086
+        },
+        {
+            "score": "2-0",
+            "home_goals": 2,
+            "away_goals": 0,
+            "probability": 0.08460166182808668,
+            "probability_percent": 8.460166182808667
+        },
+        {
+            "score": "3-1",
+            "home_goals": 3,
+            "away_goals": 1,
+            "probability": 0.08122586963055375,
+            "probability_percent": 8.122586963055376
+        },
+        {
+            "score": "3-0",
+            "home_goals": 3,
+            "away_goals": 0,
+            "probability": 0.0769391799333104,
+            "probability_percent": 7.6939179933310395
+        },
+        {
+            "score": "1-1",
+            "home_goals": 1,
+            "away_goals": 1,
+            "probability": 0.06547353543880717,
+            "probability_percent": 6.547353543880717
+        },
+        {
+            "score": "1-0",
+            "home_goals": 1,
+            "away_goals": 0,
+            "probability": 0.062018174097842736,
+            "probability_percent": 6.201817409784273
+        },
+        {
+            "score": "4-1",
+            "home_goals": 4,
+            "away_goals": 1,
+            "probability": 0.05540185319979773,
+            "probability_percent": 5.540185319979773
+        },
+        {
+            "score": "4-0",
+            "home_goals": 4,
+            "away_goals": 0,
+            "probability": 0.052478024198028224,
+            "probability_percent": 5.247802419802823
+        },
+        {
+            "score": "2-2",
+            "home_goals": 2,
+            "away_goals": 2,
+            "probability": 0.04714574813504227,
+            "probability_percent": 4.714574813504227
+        },
+        {
+            "score": "3-2",
+            "home_goals": 3,
+            "away_goals": 2,
+            "probability": 0.04287569677086786,
+            "probability_percent": 4.287569677086786
+        }
+    ],
+    "over_2_5_probability": 0.7285094800312194,
+    "under_2_5_probability": 0.2714905199687808,
+    "both_teams_to_score_probability": 0.6094569337757595,
+    "home_clean_sheet_probability": 0.34794345338939114,
+    "away_clean_sheet_probability": 0.06533116346470617,
+    "matrix_probability_sum": 1.0,
+    "expected_home_goals": 2.7282861212461746,
+    "expected_away_goals": 1.0557153026710058,
+    "match_id": 110563,
+    "home_team_id": 96,
+    "away_team_id": 89,
+    "home_team_name": "Barcelona",
+    "away_team_name": "Atlético Madrid",
+    "local_date": "2026-12-02T00:00:00",
+    "kickoff_utc": "2026-12-02T20:30:00+00:00",
+    "predicted_winner": "Barcelona"
+}
