@@ -1,0 +1,95 @@
+{
+    "matches_explained": 519,
+    "features_explained": 251,
+    "lightgbm_method": "Native TreeSHAP on log-goal rate",
+    "poisson_method": "Linear log-rate contributions",
+    "ensemble_method": "Additive rate-space contribution allocation using exponential-link rescaling and model weights",
+    "ensemble_contributions_are_exact_shap": false,
+    "poisson_home_log_additivity_error": 1.3322676295501878e-15,
+    "poisson_away_log_additivity_error": 6.661338147750939e-16,
+    "lightgbm_home_shap_additivity_error": 1.1102230246251565e-15,
+    "lightgbm_away_shap_additivity_error": 4.440892098500626e-16,
+    "ensemble_home_reconstruction_error": 1.7763568394002505e-15,
+    "ensemble_away_reconstruction_error": 8.881784197001252e-16,
+    "top_10_features": [
+        {
+            "feature": "home_elo_difference",
+            "importance_percent": 4.357707063200431
+        },
+        {
+            "feature": "away_elo_expected_score",
+            "importance_percent": 4.177064450120245
+        },
+        {
+            "feature": "away_elo_difference",
+            "importance_percent": 3.5522292230630934
+        },
+        {
+            "feature": "home_elo_expected_score",
+            "importance_percent": 2.4739547507655497
+        },
+        {
+            "feature": "difference_elo_rating",
+            "importance_percent": 2.1217412457494893
+        },
+        {
+            "feature": "home_elo_rating",
+            "importance_percent": 1.9730096982119991
+        },
+        {
+            "feature": "home_season_avg_goals_scored",
+            "importance_percent": 1.790182204268113
+        },
+        {
+            "feature": "home_venue_goals_scored_last_10",
+            "importance_percent": 1.7893264413510985
+        },
+        {
+            "feature": "away_elo_rating",
+            "importance_percent": 1.7812175041986142
+        },
+        {
+            "feature": "home_opponent_elo",
+            "importance_percent": 1.6929830113475794
+        }
+    ],
+    "feature_groups": [
+        {
+            "feature_group": "Elo and opponent strength",
+            "features": 25,
+            "importance_percent": 33.225718642510465
+        },
+        {
+            "feature_group": "Head-to-head history",
+            "features": 60,
+            "importance_percent": 15.145829836885941
+        },
+        {
+            "feature_group": "Formation and tactical history",
+            "features": 52,
+            "importance_percent": 14.447976248385876
+        },
+        {
+            "feature_group": "Recent team form",
+            "features": 54,
+            "importance_percent": 13.50247378167555
+        },
+        {
+            "feature_group": "Season performance",
+            "features": 19,
+            "importance_percent": 12.089307752226457
+        },
+        {
+            "feature_group": "Venue performance",
+            "features": 28,
+            "importance_percent": 8.625922671308523
+        },
+        {
+            "feature_group": "Rest and fixture congestion",
+            "features": 13,
+            "importance_percent": 2.9627710670071954
+        }
+    ],
+    "local_matches_explained": 2,
+    "additivity_verified": true
+}

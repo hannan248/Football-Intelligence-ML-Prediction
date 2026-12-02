@@ -1,0 +1,23 @@
+{
+    "algorithm": "LightGBM TreeSHAP",
+    "model_output": "raw_log_odds",
+    "global_sample_size": 2000,
+    "global_sample_source": "historical_test_dataset",
+    "individual_examples": 8,
+    "individual_source": "latest_completed_team_matches",
+    "feature_count": 191,
+    "reconstruction_validation": "passed",
+    "milp_explained_separately": true,
+    "top_features": [
+        "days_since_last_start",
+        "days_since_last_selection",
+        "player_minutes_played_last_3",
+        "player_minutes_played_last_10",
+        "season_start_rate",
+        "rest_days",
+        "player_minutes_played_last_5",
+        "player_season_minutes_played",
+        "last_known_tactical_position",
+        "team_start_rate_last_10"
+    ]
+}

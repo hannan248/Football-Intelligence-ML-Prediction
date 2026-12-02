@@ -1,0 +1,5 @@
+label_provenance,records,independent_accuracy,hungarian_accuracy,split
+formation_template_inference,437,0.9016018306636155,0.9633867276887872,test
+original_valid_label,7693,0.7612114909658131,0.7788898999090081,test
+formation_template_inference,160,0.8625,0.9375,recent
+original_valid_label,2380,0.7302521008403361,0.7621848739495798,recent

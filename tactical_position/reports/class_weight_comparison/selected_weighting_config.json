@@ -1,0 +1,52 @@
+{
+    "selected_strategy": "Square Root Weighting",
+    "weight_exponent": 0.5,
+    "class_weights": {
+        "0": 0.9542379641773405,
+        "1": 0.692103736198671,
+        "2": 0.8589451584728295,
+        "3": 0.9675032623933826,
+        "4": 4.167987756511467,
+        "5": 1.0054800929886356,
+        "6": 1.0414758682547687,
+        "7": 2.463295822245365,
+        "8": 1.026198325824954,
+        "9": 1.039744594489036,
+        "10": 2.4686716885788744,
+        "11": 1.0268631056350075,
+        "12": 6.917983289309364
+    },
+    "position_classes": [
+        "AM",
+        "CB",
+        "CF",
+        "CM",
+        "DM",
+        "GK",
+        "LB",
+        "LF",
+        "LM",
+        "RB",
+        "RF",
+        "RM",
+        "SW"
+    ],
+    "rare_positions": [
+        "DM",
+        "SW"
+    ],
+    "best_iteration": 227,
+    "model_path": "models/tactical_position/class_weight_comparison/selected_weighted_model.txt",
+    "selection_metric_weights": {
+        "validation_accuracy": 0.5,
+        "macro_f1": 0.3,
+        "rare_position_recall": 0.2
+    },
+    "maximum_allowed_accuracy_drop": 0.01,
+    "minimum_validation_accuracy": 0.7419398642095053,
+    "logloss_used_as_tiebreaker": true,
+    "class_weights_applied_to_training_only": true,
+    "probability_calibration_applied": false,
+    "hyperparameter_tuning_completed": false,
+    "test_and_recent_evaluated": false
+}

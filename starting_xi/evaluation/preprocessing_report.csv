@@ -1,0 +1,3 @@
+split,records,features,numerical_features,categorical_features,missing_values,missing_percentage,memory_mb,status
+Training,274626,191,185,6,3385273,6.453847198873,195.3906717300415,Passed
+Validation,23825,191,185,6,215877,4.743949940392148,16.96054744720459,Passed

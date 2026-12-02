@@ -1,0 +1,279 @@
+split,match_id,team_id,team_name,predicted_formation,assigned_formation,correct_players,actual_labeled_players,correctly_selected_labeled_players,independent_correct_player_positions,hungarian_correct_player_positions,complete_position_labels,template_valid,exact_starting_xi,exact_independent_tactical_xi,exact_hungarian_tactical_xi
+recent,47908,485,Getafe,5-3-2,5-3-2,6,11,6,5,5,True,True,False,False,False
+recent,47908,685,Alavés,3-5-2,3-5-2,8,11,8,7,8,True,True,False,False,False
+recent,47909,135,Sevilla,4-4-2,4-4-2,5,11,5,3,3,True,True,False,False,False
+recent,47909,321,Rayo Vallecano,4-2-3-1,4-2-3-1,7,11,7,7,5,True,True,False,False,False
+recent,47910,157,Villarreal,4-4-2,4-4-2,7,11,7,7,7,True,True,False,False,False
+recent,47910,692,Racing Santander,4-2-3-1,4-2-3-1,0,11,0,0,0,True,True,False,False,False
+recent,47911,644,Espanyol,4-4-2,4-4-2,7,11,7,4,4,True,True,False,False,False
+recent,47911,697,Levante,4-2-3-1,4-2-3-1,6,11,6,3,4,True,True,False,False,False
+recent,47912,686,Deportivo,4-2-3-1,4-2-3-1,0,11,0,0,0,True,True,False,False,False
+recent,47912,704,Elche,4-1-4-1,4-1-4-1,6,11,6,4,3,True,True,False,False,False
+recent,47913,89,Atlético Madrid,4-4-2,4-4-2,4,11,4,3,3,True,True,False,False,False
+recent,47913,691,Málaga,4-4-2,4-4-2,0,11,0,0,0,True,True,False,False,False
+recent,47914,321,Rayo Vallecano,4-2-3-1,4-2-3-1,7,11,7,3,3,True,True,False,False,False
+recent,47914,685,Alavés,3-5-2,3-5-2,10,11,10,7,6,True,True,False,False,False
+recent,47915,212,Real Sociedad,4-4-2,4-4-2,7,11,7,6,4,True,True,False,False,False
+recent,47915,221,Real Betis,4-2-3-1,4-2-3-1,6,11,6,4,5,True,True,False,False,False
+recent,47916,84,Athletic Club,4-2-3-1,4-2-3-1,6,11,6,6,6,True,True,False,False,False
+recent,47916,135,Sevilla,4-2-3-1,4-2-3-1,9,11,9,5,6,True,True,False,False,False
+recent,47917,134,Valencia,4-4-2,4-4-2,7,11,7,5,4,True,True,False,False,False
+recent,47917,603,Celta Vigo,3-4-3,3-4-3,7,11,7,6,6,True,True,False,False,False
+recent,47918,90,Real Madrid,4-4-2,4-4-2,6,11,6,3,3,True,True,False,False,False
+recent,47918,644,Espanyol,4-2-3-1,4-2-3-1,11,11,11,6,6,True,True,True,False,False
+recent,47919,89,Atlético Madrid,4-3-3,4-3-3,6,11,6,5,4,True,True,False,False,False
+recent,47919,157,Villarreal,4-4-2,4-4-2,11,11,11,10,11,True,True,True,False,True
+recent,47920,485,Getafe,5-3-2,5-3-2,7,11,7,6,5,True,True,False,False,False
+recent,47920,692,Racing Santander,4-2-3-1,4-2-3-1,10,11,10,8,9,True,True,False,False,False
+recent,47921,96,Barcelona,4-2-3-1,4-2-3-1,6,11,6,2,4,True,True,False,False,False
+recent,47921,704,Elche,3-5-2,3-5-2,10,11,10,8,7,True,True,False,False,False
+recent,47922,429,Osasuna,4-2-3-1,4-2-3-1,6,11,6,3,3,True,True,False,False,False
+recent,47922,697,Levante,4-2-3-1,4-2-3-1,9,11,9,6,5,True,True,False,False,False
+recent,47923,686,Deportivo,4-2-3-1,4-2-3-1,8,11,8,6,6,True,True,False,False,False
+recent,47923,691,Málaga,4-4-2,4-4-2,9,11,9,8,8,True,True,False,False,False
+recent,47924,134,Valencia,4-4-2,4-4-2,7,11,7,5,3,True,True,False,False,False
+recent,47924,221,Real Betis,4-2-3-1,4-2-3-1,6,11,6,5,5,True,True,False,False,False
+recent,47925,90,Real Madrid,4-4-2,4-4-2,11,11,11,7,6,True,True,True,False,False
+recent,47925,212,Real Sociedad,4-2-3-1,4-2-3-1,7,11,7,7,7,True,True,False,False,False
+recent,47926,429,Osasuna,4-2-3-1,4-2-3-1,6,11,6,6,5,True,True,False,False,False
+recent,47926,603,Celta Vigo,3-4-3,3-4-3,7,11,7,6,6,True,True,False,False,False
+recent,47927,84,Athletic Club,4-2-3-1,4-2-3-1,7,11,7,6,6,True,True,False,False,False
+recent,47927,96,Barcelona,4-2-3-1,4-2-3-1,8,11,8,4,5,True,True,False,False,False
+recent,47928,692,Racing Santander,4-2-3-1,4-2-3-1,8,11,8,8,8,True,True,False,False,False
+recent,47928,704,Elche,5-4-1,5-4-1,9,11,9,8,8,True,True,False,False,False
+recent,47929,157,Villarreal,4-4-2,4-4-2,9,11,9,9,9,True,True,False,False,False
+recent,47929,685,Alavés,5-3-2,5-3-2,11,11,11,10,11,True,True,True,False,True
+recent,47930,221,Real Betis,4-2-3-1,4-2-3-1,8,11,8,8,7,True,True,False,False,False
+recent,47930,697,Levante,4-1-4-1,4-1-4-1,10,11,10,9,9,True,True,False,False,False
+recent,47931,212,Real Sociedad,4-2-3-1,4-2-3-1,10,11,10,6,6,True,True,False,False,False
+recent,47931,644,Espanyol,4-4-2,4-4-2,10,11,10,5,5,True,True,False,False,False
+recent,47932,89,Atlético Madrid,4-4-2,4-4-2,8,11,8,6,6,True,True,False,False,False
+recent,47932,135,Sevilla,4-2-3-1,4-2-3-1,8,11,8,7,6,True,True,False,False,False
+recent,47933,90,Real Madrid,4-2-3-1,4-2-3-1,8,11,8,8,7,True,True,False,False,False
+recent,47933,691,Málaga,4-1-4-1,4-1-4-1,8,11,8,7,6,True,True,False,False,False
+recent,47934,134,Valencia,4-4-2,4-4-2,8,11,8,7,7,True,True,False,False,False
+recent,47934,686,Deportivo,4-2-3-1,4-2-3-1,8,11,8,5,5,True,True,False,False,False
+recent,47935,84,Athletic Club,4-2-3-1,4-2-3-1,7,11,7,5,4,True,True,False,False,False
+recent,47935,603,Celta Vigo,3-4-3,3-4-3,6,11,6,5,4,True,True,False,False,False
+recent,47936,429,Osasuna,4-2-3-1,4-2-3-1,9,11,9,5,7,True,True,False,False,False
+recent,47936,485,Getafe,3-5-2,3-5-2,10,11,10,7,7,True,True,False,False,False
+recent,47937,96,Barcelona,4-3-3,4-3-3,7,11,7,4,4,True,True,False,False,False
+recent,47937,321,Rayo Vallecano,4-2-3-1,4-2-3-1,8,11,8,5,4,True,True,False,False,False
+recent,47938,212,Real Sociedad,4-4-2,4-4-2,9,11,9,6,6,True,True,False,False,False
+recent,47938,603,Celta Vigo,3-4-3,3-4-3,7,11,7,7,5,True,True,False,False,False
+recent,47939,90,Real Madrid,4-2-3-1,4-2-3-1,9,11,9,9,9,True,True,False,False,False
+recent,47939,221,Real Betis,4-2-3-1,4-2-3-1,9,11,9,9,9,True,True,False,False,False
+recent,47940,84,Athletic Club,4-2-3-1,4-2-3-1,7,11,7,7,3,True,True,False,False,False
+recent,47940,89,Atlético Madrid,4-4-2,4-4-2,11,11,11,10,11,True,True,True,False,True
+recent,47941,321,Rayo Vallecano,4-2-3-1,4-2-3-1,9,11,9,6,6,True,True,False,False,False
+recent,47941,692,Racing Santander,4-2-3-1,4-2-3-1,8,11,8,8,8,True,True,False,False,False
+recent,47942,157,Villarreal,4-4-2,4-4-2,6,11,6,6,6,True,True,False,False,False
+recent,47942,686,Deportivo,4-2-3-1,4-2-3-1,10,11,10,10,5,True,True,False,False,False
+recent,47943,96,Barcelona,4-2-3-1,4-2-3-1,10,11,10,6,7,True,True,False,False,False
+recent,47943,134,Valencia,4-4-2,4-4-2,7,11,7,5,4,True,True,False,False,False
+recent,47944,691,Málaga,4-4-2,4-4-2,8,11,8,4,4,True,True,False,False,False
+recent,47944,697,Levante,4-1-4-1,4-1-4-1,10,11,10,9,8,True,True,False,False,False
+recent,47945,429,Osasuna,4-2-3-1,4-2-3-1,9,11,9,6,7,True,True,False,False,False
+recent,47945,685,Alavés,5-3-2,5-3-2,9,11,9,7,6,True,True,False,False,False
+recent,47946,135,Sevilla,4-2-3-1,4-2-3-1,8,11,8,6,5,True,True,False,False,False
+recent,47946,644,Espanyol,4-2-3-1,4-2-3-1,9,11,9,9,9,True,True,False,False,False
+recent,47947,485,Getafe,4-4-2,4-4-2,9,11,9,8,8,True,True,False,False,False
+recent,47947,603,Celta Vigo,3-4-3,3-4-3,6,11,6,6,5,True,True,False,False,False
+recent,47948,212,Real Sociedad,4-2-3-1,4-2-3-1,6,11,6,4,3,True,True,False,False,False
+recent,47948,704,Elche,3-5-2,3-5-2,8,11,8,7,8,True,True,False,False,False
+recent,47949,134,Valencia,4-4-2,4-4-2,7,11,7,4,5,True,True,False,False,False
+recent,47949,135,Sevilla,4-3-3,4-3-3,8,11,8,6,5,True,True,False,False,False
+recent,47950,685,Alavés,3-5-2,3-5-2,10,11,10,9,9,True,True,False,False,False
+recent,47950,692,Racing Santander,4-2-3-1,4-2-3-1,8,11,8,8,8,True,True,False,False,False
+recent,47951,429,Osasuna,4-2-3-1,4-2-3-1,8,11,8,6,8,True,True,False,False,False
+recent,47951,644,Espanyol,4-2-3-1,4-2-3-1,8,11,8,7,6,True,True,False,False,False
+recent,47952,84,Athletic Club,4-2-3-1,4-2-3-1,10,11,10,10,9,True,True,False,False,False
+recent,47952,704,Elche,3-5-2,3-5-2,7,11,7,4,4,True,True,False,False,False
+recent,47953,90,Real Madrid,4-2-3-1,4-2-3-1,7,11,7,7,7,True,True,False,False,False
+recent,47953,321,Rayo Vallecano,4-2-3-1,4-2-3-1,8,11,8,6,6,True,True,False,False,False
+recent,47954,603,Celta Vigo,3-4-3,3-4-3,7,11,7,7,6,True,True,False,False,False
+recent,47954,691,Málaga,4-4-2,4-4-2,10,11,10,9,8,True,True,False,False,False
+recent,47955,96,Barcelona,4-3-3,4-3-3,11,11,11,10,11,True,True,True,False,True
+recent,47955,697,Levante,4-1-4-1,4-1-4-1,6,11,6,6,5,True,True,False,False,False
+recent,47956,485,Getafe,5-3-2,5-3-2,9,11,9,7,7,True,True,False,False,False
+recent,47956,686,Deportivo,4-4-2,4-4-2,10,11,10,9,8,True,True,False,False,False
+recent,47957,89,Atlético Madrid,4-4-2,4-4-2,10,10,9,7,7,False,True,False,,
+recent,47957,212,Real Sociedad,4-4-2,4-4-2,8,11,8,5,4,True,True,False,False,False
+recent,47958,157,Villarreal,4-4-2,4-4-2,7,11,7,7,6,True,True,False,False,False
+recent,47958,221,Real Betis,4-2-3-1,4-2-3-1,8,11,8,7,6,True,True,False,False,False
+recent,47959,321,Rayo Vallecano,4-2-3-1,4-2-3-1,8,11,8,6,6,True,True,False,False,False
+recent,47959,644,Espanyol,4-2-3-1,4-2-3-1,7,11,7,6,7,True,True,False,False,False
+recent,47960,134,Valencia,4-4-2,4-4-2,5,11,5,1,2,True,True,False,False,False
+recent,47960,685,Alavés,3-5-2,3-5-2,9,11,9,8,7,True,True,False,False,False
+recent,47961,90,Real Madrid,4-2-3-1,4-2-3-1,9,11,9,8,8,True,True,False,False,False
+recent,47961,704,Elche,3-5-2,3-5-2,7,10,7,5,4,False,True,False,,
+recent,47962,135,Sevilla,4-2-3-1,4-2-3-1,10,11,10,9,10,True,True,False,False,False
+recent,47962,686,Deportivo,4-4-2,4-4-2,7,11,7,6,6,True,True,False,False,False
+recent,47963,89,Atlético Madrid,4-4-2,4-4-2,7,11,7,4,5,True,True,False,False,False
+recent,47963,429,Osasuna,4-2-3-1,4-2-3-1,5,11,5,5,3,True,True,False,False,False
+recent,47964,96,Barcelona,4-3-3,4-3-3,6,11,6,5,6,True,True,False,False,False
+recent,47964,692,Racing Santander,4-2-3-1,4-2-3-1,2,11,2,1,1,True,True,False,False,False
+recent,47965,221,Real Betis,4-2-3-1,4-2-3-1,5,11,5,4,4,True,True,False,False,False
+recent,47965,485,Getafe,4-4-2,4-4-2,8,11,8,5,3,True,True,False,False,False
+recent,47966,157,Villarreal,4-4-2,4-4-2,5,11,5,4,4,True,True,False,False,False
+recent,47966,691,Málaga,4-1-4-1,4-1-4-1,8,11,8,6,6,True,True,False,False,False
+recent,47967,644,Espanyol,4-2-3-1,4-2-3-1,8,11,8,6,4,True,True,False,False,False
+recent,47967,704,Elche,4-4-2,4-4-2,9,11,9,7,7,True,True,False,False,False
+recent,47968,321,Rayo Vallecano,4-2-3-1,4-2-3-1,9,11,9,6,6,True,True,False,False,False
+recent,47968,429,Osasuna,4-2-3-1,4-2-3-1,7,11,7,3,3,True,True,False,False,False
+recent,47969,84,Athletic Club,4-2-3-1,4-2-3-1,8,11,8,8,8,True,True,False,False,False
+recent,47969,685,Alavés,3-5-2,3-5-2,8,11,8,6,5,True,True,False,False,False
+recent,47970,603,Celta Vigo,3-4-3,3-4-3,8,11,8,8,8,True,True,False,False,False
+recent,47970,692,Racing Santander,4-2-3-1,4-2-3-1,9,11,9,6,6,True,True,False,False,False
+recent,47971,96,Barcelona,4-3-3,4-3-3,7,11,7,6,7,True,True,False,False,False
+recent,47971,135,Sevilla,4-2-3-1,4-2-3-1,8,11,8,6,6,True,True,False,False,False
+recent,47972,485,Getafe,4-4-2,4-4-2,9,10,8,4,5,False,True,False,,
+recent,47972,691,Málaga,4-1-4-1,4-1-4-1,7,11,7,7,6,True,True,False,False,False
+recent,47973,89,Atlético Madrid,4-4-2,4-4-2,8,11,8,6,6,True,True,False,False,False
+recent,47973,90,Real Madrid,4-2-3-1,4-2-3-1,11,11,11,11,11,True,True,True,True,True
+recent,47974,157,Villarreal,4-4-2,4-4-2,5,11,5,3,3,True,True,False,False,False
+recent,47974,697,Levante,4-1-4-1,4-1-4-1,10,11,10,6,5,True,True,False,False,False
+recent,47975,221,Real Betis,4-2-3-1,4-2-3-1,10,11,10,6,6,True,True,False,False,False
+recent,47975,686,Deportivo,4-4-2,4-4-2,6,11,6,6,6,True,True,False,False,False
+recent,47976,134,Valencia,4-2-3-1,4-2-3-1,10,11,10,6,5,True,True,False,False,False
+recent,47976,212,Real Sociedad,4-2-3-1,4-2-3-1,8,11,8,5,5,True,True,False,False,False
+recent,47977,644,Espanyol,4-2-3-1,4-2-3-1,7,11,7,6,6,True,True,False,False,False
+recent,47977,691,Málaga,4-1-4-1,4-1-4-1,8,11,8,7,6,True,True,False,False,False
+recent,47978,89,Atlético Madrid,4-4-2,4-4-2,7,11,7,4,4,True,True,False,False,False
+recent,47978,685,Alavés,3-5-2,3-5-2,10,11,10,9,8,True,True,False,False,False
+recent,47979,96,Barcelona,4-3-3,4-3-3,7,11,7,5,6,True,True,False,False,False
+recent,47979,485,Getafe,4-4-2,4-4-2,9,11,9,6,5,True,True,False,False,False
+recent,47980,90,Real Madrid,4-2-3-1,4-2-3-1,7,11,7,7,7,True,True,False,False,False
+recent,47980,157,Villarreal,4-4-2,4-4-2,9,11,9,5,6,True,True,False,False,False
+recent,47981,603,Celta Vigo,3-4-3,3-4-3,7,11,7,6,7,True,True,False,False,False
+recent,47981,704,Elche,4-3-3,4-3-3,9,11,9,4,3,True,True,False,False,False
+recent,47982,212,Real Sociedad,4-4-2,4-4-2,7,11,7,5,6,True,True,False,False,False
+recent,47982,686,Deportivo,4-4-2,4-4-2,8,11,8,6,6,True,True,False,False,False
+recent,47983,221,Real Betis,4-2-3-1,4-2-3-1,8,11,8,6,7,True,True,False,False,False
+recent,47983,429,Osasuna,4-2-3-1,4-2-3-1,7,11,7,6,5,True,True,False,False,False
+recent,47984,134,Valencia,4-4-2,4-4-2,8,11,8,6,5,True,True,False,False,False
+recent,47984,692,Racing Santander,4-2-3-1,4-2-3-1,9,11,9,5,5,True,True,False,False,False
+recent,47985,135,Sevilla,4-2-3-1,4-2-3-1,9,11,9,8,7,True,True,False,False,False
+recent,47985,697,Levante,4-4-2,4-4-2,8,11,8,8,7,True,True,False,False,False
+recent,47986,686,Deportivo,4-4-2,4-4-2,10,11,10,7,7,True,True,False,False,False
+recent,47986,697,Levante,4-4-2,4-4-2,8,11,8,6,6,True,True,False,False,False
+recent,47987,89,Atlético Madrid,4-4-2,4-4-2,6,11,6,6,6,True,True,False,False,False
+recent,47987,644,Espanyol,4-2-3-1,4-2-3-1,9,11,9,5,5,True,True,False,False,False
+recent,47988,157,Villarreal,4-4-2,4-4-2,8,11,8,6,6,True,True,False,False,False
+recent,47988,704,Elche,5-3-2,5-3-2,8,11,8,5,7,True,True,False,False,False
+recent,47989,96,Barcelona,4-3-3,4-3-3,8,11,8,5,5,True,True,False,False,False
+recent,47989,221,Real Betis,4-2-3-1,4-2-3-1,7,11,7,7,6,True,True,False,False,False
+recent,47990,84,Athletic Club,4-2-3-1,4-2-3-1,6,11,6,5,5,True,True,False,False,False
+recent,47990,134,Valencia,4-4-2,4-4-2,9,11,9,5,5,True,True,False,False,False
+recent,47991,429,Osasuna,4-4-2,4-4-2,8,11,8,6,5,True,True,False,False,False
+recent,47991,692,Racing Santander,4-2-3-1,4-2-3-1,10,11,10,6,9,True,True,False,False,False
+recent,47992,603,Celta Vigo,3-4-3,3-4-3,5,11,5,5,4,True,True,False,False,False
+recent,47992,685,Alavés,3-5-2,3-5-2,10,11,10,8,6,True,True,False,False,False
+recent,47993,212,Real Sociedad,4-4-2,4-4-2,6,11,6,5,5,True,True,False,False,False
+recent,47993,691,Málaga,4-1-4-1,4-1-4-1,8,11,8,6,8,True,True,False,False,False
+recent,47994,90,Real Madrid,4-2-3-1,4-2-3-1,9,11,9,7,9,True,True,False,False,False
+recent,47994,135,Sevilla,4-2-3-1,4-2-3-1,9,11,9,7,9,True,True,False,False,False
+recent,47995,321,Rayo Vallecano,4-2-3-1,4-2-3-1,7,11,7,4,4,True,True,False,False,False
+recent,47995,485,Getafe,4-4-2,4-4-2,7,11,7,5,4,True,True,False,False,False
+recent,47996,84,Athletic Club,4-2-3-1,4-2-3-1,7,11,7,7,7,True,True,False,False,False
+recent,47996,697,Levante,4-4-2,4-4-2,9,11,9,8,8,True,True,False,False,False
+recent,47997,685,Alavés,3-5-2,3-5-2,9,11,9,6,6,True,True,False,False,False
+recent,47997,691,Málaga,4-1-4-1,4-1-4-1,7,11,7,6,4,True,True,False,False,False
+recent,47998,321,Rayo Vallecano,4-2-3-1,4-2-3-1,10,11,10,8,7,True,True,False,False,False
+recent,47998,704,Elche,5-3-2,5-3-2,10,11,10,5,4,True,True,False,False,False
+recent,47999,644,Espanyol,4-2-3-1,4-2-3-1,8,11,8,6,6,True,True,False,False,False
+recent,47999,692,Racing Santander,4-2-3-1,4-2-3-1,10,11,10,8,8,True,True,False,False,False
+recent,48000,134,Valencia,4-2-3-1,4-2-3-1,10,11,10,8,5,True,True,False,False,False
+recent,48000,157,Villarreal,4-4-2,4-4-2,7,11,7,6,4,True,True,False,False,False
+recent,48001,89,Atlético Madrid,4-4-2,4-4-2,8,11,8,5,4,True,True,False,False,False
+recent,48001,686,Deportivo,4-4-2,4-4-2,7,11,7,7,7,True,True,False,False,False
+recent,73469,84,Athletic Club,4-2-3-1,4-2-3-1,9,11,9,7,7,True,True,False,False,False
+recent,73469,485,Getafe,4-4-2,4-4-2,8,11,8,4,6,True,True,False,False,False
+recent,73480,221,Real Betis,4-2-3-1,4-2-3-1,7,11,7,5,5,True,True,False,False,False
+recent,73480,603,Celta Vigo,3-4-3,3-4-3,7,11,7,6,6,True,True,False,False,False
+recent,73492,212,Real Sociedad,4-4-2,4-4-2,7,11,7,6,5,True,True,False,False,False
+recent,73492,697,Levante,4-4-2,4-4-2,9,11,9,9,7,True,True,False,False,False
+recent,73495,90,Real Madrid,4-2-3-1,4-2-3-1,9,11,9,9,8,True,True,False,False,False
+recent,73495,96,Barcelona,4-3-3,4-3-3,10,11,10,7,9,True,True,False,False,False
+recent,73500,135,Sevilla,4-2-3-1,4-2-3-1,9,11,9,5,5,True,True,False,False,False
+recent,73500,429,Osasuna,4-4-2,4-4-2,10,11,10,8,7,True,True,False,False,False
+recent,73531,157,Villarreal,4-4-2,4-4-2,7,11,7,7,6,True,True,False,False,False
+recent,73531,644,Espanyol,4-2-3-1,4-2-3-1,8,11,8,7,7,True,True,False,False,False
+recent,73542,89,Atlético Madrid,4-4-2,4-4-2,11,11,11,11,11,True,True,True,True,True
+recent,73542,697,Levante,4-4-2,4-4-2,9,11,9,3,3,True,True,False,False,False
+recent,73566,321,Rayo Vallecano,4-2-3-1,4-2-3-1,9,11,9,6,6,True,True,False,False,False
+recent,73566,603,Celta Vigo,3-4-3,3-4-3,9,11,9,7,9,True,True,False,False,False
+recent,73572,221,Real Betis,4-2-3-1,4-2-3-1,7,11,7,6,6,True,True,False,False,False
+recent,73572,691,Málaga,4-1-4-1,4-1-4-1,10,11,10,10,10,True,True,False,False,False
+recent,73583,96,Barcelona,4-3-3,4-3-3,7,11,7,6,7,True,True,False,False,False
+recent,73583,685,Alavés,5-3-2,5-3-2,7,10,6,5,4,False,True,False,,
+recent,73589,135,Sevilla,4-2-3-1,4-2-3-1,10,11,10,8,5,True,True,False,False,False
+recent,73589,485,Getafe,4-4-2,4-4-2,9,11,9,2,2,True,True,False,False,False
+recent,73598,90,Real Madrid,4-2-3-1,4-2-3-1,10,11,10,10,10,True,True,False,False,False
+recent,73598,692,Racing Santander,4-2-3-1,4-2-3-1,9,11,9,9,9,True,True,False,False,False
+recent,73605,134,Valencia,4-4-2,4-4-2,9,11,9,5,7,True,True,False,False,False
+recent,73605,704,Elche,4-3-3,4-3-3,11,11,11,8,11,True,True,True,False,True
+recent,73610,84,Athletic Club,4-2-3-1,4-2-3-1,8,11,8,4,5,True,True,False,False,False
+recent,73610,212,Real Sociedad,4-4-2,4-4-2,10,11,10,8,7,True,True,False,False,False
+recent,73618,429,Osasuna,4-3-3,4-3-3,8,11,8,7,7,True,True,False,False,False
+recent,73618,686,Deportivo,4-4-2,4-4-2,9,11,9,6,6,True,True,False,False,False
+recent,73700,135,Sevilla,4-4-2,4-4-2,9,11,9,5,5,True,True,False,False,False
+recent,73700,685,Alavés,3-5-2,3-5-2,7,11,7,6,7,True,True,False,False,False
+recent,73710,691,Málaga,4-1-4-1,4-1-4-1,8,11,8,6,5,True,True,False,False,False
+recent,73710,692,Racing Santander,4-2-3-1,4-2-3-1,9,11,9,8,8,True,True,False,False,False
+recent,73732,644,Espanyol,4-2-3-1,4-2-3-1,7,11,7,3,2,True,True,False,False,False
+recent,73732,686,Deportivo,4-2-3-1,4-2-3-1,10,11,10,7,7,True,True,False,False,False
+recent,73738,84,Athletic Club,4-2-3-1,4-2-3-1,11,11,11,10,9,True,True,True,False,False
+recent,73738,429,Osasuna,4-3-3,4-3-3,8,11,8,8,7,True,True,False,False,False
+recent,108961,90,Real Madrid,4-2-3-1,4-2-3-1,11,11,11,11,11,True,True,True,True,True
+recent,108961,134,Valencia,4-4-2,4-4-2,9,11,9,8,6,True,True,False,False,False
+recent,108967,221,Real Betis,4-2-3-1,4-2-3-1,9,11,9,8,8,True,True,False,False,False
+recent,108967,704,Elche,4-3-3,4-3-3,8,11,8,7,8,True,True,False,False,False
+recent,108978,212,Real Sociedad,4-4-2,4-4-2,6,11,6,4,4,True,True,False,False,False
+recent,108978,321,Rayo Vallecano,4-2-3-1,4-2-3-1,10,11,10,6,8,True,True,False,False,False
+recent,108988,157,Villarreal,4-4-2,4-4-2,8,11,8,4,4,True,True,False,False,False
+recent,108988,485,Getafe,4-2-3-1,4-2-3-1,9,11,9,7,4,True,True,False,False,False
+recent,108989,603,Celta Vigo,3-4-3,3-4-3,6,11,6,6,5,True,True,False,False,False
+recent,108989,697,Levante,4-4-2,4-4-2,9,11,9,4,4,True,True,False,False,False
+recent,108996,89,Atlético Madrid,4-4-2,4-4-2,10,11,10,10,10,True,True,False,False,False
+recent,108996,96,Barcelona,4-3-3,4-3-3,9,11,9,4,3,True,True,False,False,False
+recent,109204,84,Athletic Club,4-2-3-1,4-2-3-1,8,0,0,0,0,False,True,False,,
+recent,109204,644,Espanyol,4-2-3-1,4-2-3-1,7,0,0,0,0,False,True,False,,
+recent,109215,685,Alavés,3-5-2,3-5-2,9,0,0,0,0,False,True,False,,
+recent,109215,686,Deportivo,4-2-3-1,4-2-3-1,5,0,0,0,0,False,True,False,,
+recent,109241,134,Valencia,4-4-2,4-4-2,8,0,0,0,0,False,True,False,,
+recent,109241,321,Rayo Vallecano,4-2-3-1,4-2-3-1,8,0,0,0,0,False,True,False,,
+recent,109248,135,Sevilla,4-2-3-1,4-2-3-1,8,0,0,0,0,False,True,False,,
+recent,109248,221,Real Betis,4-2-3-1,4-2-3-1,9,0,0,0,0,False,True,False,,
+recent,109258,90,Real Madrid,4-2-3-1,4-2-3-1,8,0,0,0,0,False,True,False,,
+recent,109258,603,Celta Vigo,4-2-3-1,4-2-3-1,7,0,0,0,0,False,True,False,,
+recent,109266,96,Barcelona,4-3-3,4-3-3,8,0,0,0,0,False,True,False,,
+recent,109266,157,Villarreal,4-4-2,4-4-2,8,0,0,0,0,False,True,False,,
+recent,109274,212,Real Sociedad,4-4-2,4-4-2,7,0,0,0,0,False,True,False,,
+recent,109274,692,Racing Santander,4-2-3-1,4-2-3-1,10,0,0,0,0,False,True,False,,
+recent,109280,429,Osasuna,4-3-3,4-3-3,7,0,0,0,0,False,True,False,,
+recent,109280,691,Málaga,5-3-2,5-3-2,6,0,0,0,0,False,True,False,,
+recent,109285,89,Atlético Madrid,4-4-2,4-4-2,8,0,0,0,0,False,True,False,,
+recent,109285,485,Getafe,4-4-2,4-4-2,6,0,0,0,0,False,True,False,,
+recent,109291,697,Levante,4-2-3-1,4-2-3-1,9,0,0,0,0,False,True,False,,
+recent,109291,704,Elche,4-3-3,4-3-3,10,0,0,0,0,False,True,False,,
+recent,109442,692,Racing Santander,4-2-3-1,4-2-3-1,10,0,0,0,0,False,True,False,,
+recent,109442,697,Levante,4-4-2,4-4-2,8,0,0,0,0,False,True,False,,
+recent,109447,221,Real Betis,4-2-3-1,4-2-3-1,10,0,0,0,0,False,True,False,,
+recent,109447,321,Rayo Vallecano,4-2-3-1,4-2-3-1,9,0,0,0,0,False,True,False,,
+recent,109441,84,Athletic Club,4-2-3-1,4-2-3-1,8,0,0,0,0,False,True,False,,
+recent,109441,691,Málaga,4-4-2,4-4-2,7,0,0,0,0,False,True,False,,
+recent,109444,89,Atlético Madrid,4-4-2,4-4-2,7,0,0,0,0,False,True,False,,
+recent,109444,704,Elche,4-3-3,4-3-3,10,0,0,0,0,False,True,False,,
+recent,109440,90,Real Madrid,4-2-3-1,4-2-3-1,9,0,0,0,0,False,True,False,,
+recent,109440,685,Alavés,3-5-2,3-5-2,9,0,0,0,0,False,True,False,,
+recent,109438,134,Valencia,4-4-2,4-4-2,9,0,0,0,0,False,True,False,,
+recent,109438,429,Osasuna,4-3-3,4-3-3,8,0,0,0,0,False,True,False,,
+recent,109445,96,Barcelona,4-3-3,4-3-3,9,0,0,0,0,False,True,False,,
+recent,109445,686,Deportivo,4-2-3-1,4-2-3-1,9,0,0,0,0,False,True,False,,
+recent,109446,157,Villarreal,4-4-2,4-4-2,9,0,0,0,0,False,True,False,,
+recent,109446,603,Celta Vigo,3-4-3,3-4-3,5,0,0,0,0,False,True,False,,
+recent,109439,135,Sevilla,4-2-3-1,4-2-3-1,10,0,0,0,0,False,True,False,,
+recent,109439,212,Real Sociedad,4-4-2,4-4-2,9,0,0,0,0,False,True,False,,
+recent,109443,485,Getafe,4-4-2,4-4-2,9,0,0,0,0,False,True,False,,
+recent,109443,644,Espanyol,4-2-3-1,4-2-3-1,8,0,0,0,0,False,True,False,,

@@ -1,0 +1,7 @@
+split,result,expected_calibration_error
+Recent,Away Win,0.08489190336426716
+Recent,Draw,0.040740695473916635
+Recent,Home Win,0.06680723162067027
+Test,Away Win,0.04213883459114037
+Test,Draw,0.03457004197182511
+Test,Home Win,0.05020299845437236

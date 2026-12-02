@@ -1,0 +1,137 @@
+{
+    "completed_step": "10.9",
+    "model": "Optimized LightGBM Multiclass",
+    "explanation_method": "LightGBM TreeSHAP",
+    "model_iterations": 409,
+    "features": 191,
+    "position_classes": [
+        "AM",
+        "CB",
+        "CF",
+        "CM",
+        "DM",
+        "GK",
+        "LB",
+        "LF",
+        "LM",
+        "RB",
+        "RF",
+        "RM",
+        "SW"
+    ],
+    "global_sample_size": 1500,
+    "global_explanation_split": "test",
+    "sampling_random_state": 42,
+    "individual_explanation_split": "recent",
+    "individual_players_explained": 22,
+    "global_additivity_max_error": 2.9976021664879227e-14,
+    "individual_additivity_max_error": 1.5765166949677223e-14,
+    "additivity_verified": true,
+    "top_10_features": [
+        {
+            "feature": "last_known_tactical_position",
+            "importance_percent": 11.393321785096838
+        },
+        {
+            "feature": "historical_position_CB_rate",
+            "importance_percent": 7.853791683922856
+        },
+        {
+            "feature": "historical_position_CM_rate",
+            "importance_percent": 6.480626145126722
+        },
+        {
+            "feature": "historical_position_CF_rate",
+            "importance_percent": 4.831131124409532
+        },
+        {
+            "feature": "historical_position_LB_rate",
+            "importance_percent": 3.646636059860346
+        },
+        {
+            "feature": "historical_position_GK_rate",
+            "importance_percent": 3.5409051598792587
+        },
+        {
+            "feature": "historical_position_RB_rate",
+            "importance_percent": 3.234559996819381
+        },
+        {
+            "feature": "historical_position_AM_rate",
+            "importance_percent": 3.099569097737115
+        },
+        {
+            "feature": "historical_position_LM_rate",
+            "importance_percent": 2.4381715729241096
+        },
+        {
+            "feature": "historical_position_RM_rate",
+            "importance_percent": 2.3338531271710488
+        }
+    ],
+    "feature_group_importance": [
+        {
+            "feature_group": "Historical Tactical Positions",
+            "total_importance": 1.9971285872771682,
+            "feature_count": 17,
+            "importance_percent": 52.10686681495824
+        },
+        {
+            "feature_group": "Player Performance",
+            "total_importance": 0.5168616147213727,
+            "feature_count": 29,
+            "importance_percent": 13.485380706892414
+        },
+        {
+            "feature_group": "Other Team and Match Features",
+            "total_importance": 0.35622531514972566,
+            "feature_count": 51,
+            "importance_percent": 9.294236320521517
+        },
+        {
+            "feature_group": "Formation History",
+            "total_importance": 0.348843395800002,
+            "feature_count": 31,
+            "importance_percent": 9.101635458040631
+        },
+        {
+            "feature_group": "Head-to-Head History",
+            "total_importance": 0.2583140209168733,
+            "feature_count": 30,
+            "importance_percent": 6.739643290922379
+        },
+        {
+            "feature_group": "Player Selection History",
+            "total_importance": 0.1370076126962926,
+            "feature_count": 16,
+            "importance_percent": 3.5746508626839466
+        },
+        {
+            "feature_group": "Team Strength",
+            "total_importance": 0.11244816382805425,
+            "feature_count": 7,
+            "importance_percent": 2.9338729281139933
+        },
+        {
+            "feature_group": "Playing Minutes",
+            "total_importance": 0.08784729843980954,
+            "feature_count": 4,
+            "importance_percent": 2.2920143995824596
+        },
+        {
+            "feature_group": "Rest and Schedule",
+            "total_importance": 0.018079075772824416,
+            "feature_count": 6,
+            "importance_percent": 0.47169921828441586
+        }
+    ],
+    "explained_output": "Raw multiclass model scores",
+    "hungarian_assignment_explained": false,
+    "upcoming_match_explained": false,
+    "actual_starters_used_for_individual_examples": true,
+    "model_retrained": false,
+    "probabilities_calibrated": false,
+    "next_step": "10.10",
+    "next_task": "Final Tactical Position Model Export",
+    "execution_time_seconds": 97.21
+}

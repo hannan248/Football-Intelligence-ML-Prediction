@@ -1,0 +1,13 @@
+split,feature,unknown_count,unknown_percentage
+Training,formation_lag_1,947,0.34483260871148397
+Training,formation_lag_2,1235,0.44970250449702504
+Training,formation_lag_3,1494,0.5440125843874942
+Training,previous_venue_formation,1233,0.44897424133184766
+Training,previous_h2h_formation,16179,5.891284874702323
+Training,last_known_tactical_position,42157,15.35069512719116
+Validation,formation_lag_1,0,0.0
+Validation,formation_lag_2,0,0.0
+Validation,formation_lag_3,0,0.0
+Validation,previous_venue_formation,0,0.0
+Validation,previous_h2h_formation,133,0.5582371458551941
+Validation,last_known_tactical_position,4556,19.122770199370407

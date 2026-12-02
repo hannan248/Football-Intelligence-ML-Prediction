@@ -1,0 +1,58 @@
+{
+    "selected_model": "Optimized LightGBM Constrained",
+    "validation_accuracy": 0.7514354066985646,
+    "evaluation": [
+        {
+            "model": "Optimized LightGBM Constrained",
+            "team_fixtures": 750,
+            "avg_correct_players": 8.3253333333,
+            "xi_accuracy": 0.7568484848,
+            "exact_xi_accuracy": 0.048,
+            "at_least_10_correct": 0.2333333333,
+            "at_least_9_correct": 0.532,
+            "classification_accuracy": 0.8336793052,
+            "precision": 0.7568484848,
+            "recall": 0.7648211661,
+            "f1_score": 0.7608139393,
+            "split": "Test"
+        },
+        {
+            "model": "Optimized LightGBM Constrained",
+            "team_fixtures": 278,
+            "avg_correct_players": 8.0431654676,
+            "xi_accuracy": 0.7311968607,
+            "exact_xi_accuracy": 0.0395683453,
+            "at_least_10_correct": 0.190647482,
+            "at_least_9_correct": 0.4172661871,
+            "classification_accuracy": 0.8450466548,
+            "precision": 0.7311968607,
+            "recall": 0.7515966387,
+            "f1_score": 0.741256423,
+            "split": "Recent"
+        }
+    ],
+    "candidate_coverage": [
+        {
+            "split": "Test",
+            "candidate_records": 23605,
+            "team_fixtures": 750,
+            "avg_candidates": 31.4733333333,
+            "avg_available_actual_starters": 10.8853333333,
+            "candidate_coverage": 0.9895757576,
+            "exact_xi_upper_bound": 0.9426666667,
+            "missing_actual_starters": 86
+        },
+        {
+            "split": "Recent",
+            "candidate_records": 10074,
+            "team_fixtures": 278,
+            "avg_candidates": 36.2374100719,
+            "avg_available_actual_starters": 10.7014388489,
+            "candidate_coverage": 0.9728580772,
+            "exact_xi_upper_bound": 0.881294964,
+            "missing_actual_starters": 83
+        }
+    ],
+    "test_data_used_for_training": false,
+    "test_data_used_for_tuning": false
+}

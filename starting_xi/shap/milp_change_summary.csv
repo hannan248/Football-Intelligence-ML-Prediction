@@ -1,0 +1,10 @@
+position_group,selection_change,players
+DEF,Added by positional optimization,2
+DEF,Removed by positional optimization,28
+FWD,Added by positional optimization,53
+FWD,Removed by positional optimization,2
+GK,Added by positional optimization,2
+GK,Removed by positional optimization,6
+MID,Added by positional optimization,7
+MID,Removed by positional optimization,23
+UNKNOWN,Removed by positional optimization,5

@@ -1,0 +1,3 @@
+split,best_baseline,baseline_nll,ensemble_nll,relative_nll_improvement_percent,winner_accuracy_improvement_pp,beats_best_baseline_nll
+Test,B2_League_Average_Poisson,2.863642268272572,2.777028025321398,3.0246181204547717,4.473684210526319,True
+Recent,B4_Venue_Attack_Defence,3.1254635742294994,3.0070811803933015,3.7876747248728346,1.4388489208633115,True

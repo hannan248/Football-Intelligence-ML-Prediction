@@ -1,0 +1,9 @@
+match_id,team_id,player_id,season_id,local_date,kickoff_utc,target_started,starting_probability,last_known_position,GK_rate,DEF_rate,MID_rate,FWD_rate,position_group,unconstrained_selected,constrained_selected,correct_selection,false_positive,false_negative,split,feature_index,player_name,team_name,prediction_type
+109445,96,10419,242,2026-11-29,2026-11-29 15:15:00+00:00,1,0.9451068028358923,GK,1.0,0.0,0.0,0.0,GK,1,1,1,0,0,Recent,9846,Joan García,Barcelona,True Positive
+109445,96,9391,242,2026-11-29,2026-11-29 15:15:00+00:00,0,0.7917681164664224,CM,0.0,0.0,0.92592585,0.074074075,MID,1,1,0,1,0,Recent,9843,Fermín López,Barcelona,False Positive
+109445,96,7333,242,2026-11-29,2026-11-29 15:15:00+00:00,1,0.37902842879039605,RM,0.0,0.0,0.974359,0.025641026,MID,0,0,0,0,1,Recent,9833,Dani Olmo,Barcelona,False Negative
+109445,96,8698,242,2026-11-29,2026-11-29 15:15:00+00:00,0,0.44198809703857833,LF,0.0,0.0,0.5,0.5,FWD,0,0,0,0,0,Recent,9837,Karim Adeyemi,Barcelona,True Negative
+109444,89,3789,242,2026-11-28,2026-11-28 17:30:00+00:00,1,0.9715645272711646,GK,1.0,0.0,0.0,0.0,GK,1,1,1,0,0,Recent,9650,Jan Oblak,Atlético Madrid,True Positive
+109444,89,3796,242,2026-11-28,2026-11-28 17:30:00+00:00,0,0.7914239643481982,CM,0.0,0.02660754,0.9667406,0.006651885,MID,1,1,0,1,0,Recent,9651,Koke,Atlético Madrid,False Positive
+109444,89,10336,242,2026-11-28,2026-11-28 17:30:00+00:00,1,0.3877251605556204,CB,0.0,1.0,0.0,0.0,DEF,0,0,0,0,1,Recent,9667,Marc Pubill,Atlético Madrid,False Negative
+109444,89,8501,242,2026-11-28,2026-11-28 17:30:00+00:00,0,0.2141583878969831,CF,0.0,0.0,0.0,1.0,FWD,0,0,0,0,0,Recent,9657,Alexander Sørloth,Atlético Madrid,True Negative

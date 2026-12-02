@@ -1,0 +1,5 @@
+test,status,message
+Missing feature,Passed,Missing required columns: ['is_home']
+Empty candidate pool,Passed,Candidate data cannot be empty
+Fewer than 11 candidates,Passed,Every team must contain at least 11 candidates
+Duplicate player,Passed,Duplicate candidate players found

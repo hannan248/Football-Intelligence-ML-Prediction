@@ -1,0 +1,7 @@
+{
+    "selected_model": "Optimized LightGBM",
+    "validation_accuracy": 0.7544258373205742,
+    "average_correct_players": 8.298684210526316,
+    "optimization_objective": "maximize_starting_xi_accuracy",
+    "completed_trials": 20
+}

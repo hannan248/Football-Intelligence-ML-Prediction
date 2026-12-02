@@ -1,0 +1,9 @@
+strategy,label_provenance,records,accuracy,top_3_accuracy
+Unweighted,formation_template_inference,495,0.9191919191919192,0.9676767676767677
+Unweighted,original_valid_label,7753,0.7412614471817361,0.9346059589836192
+Mild Weighting,formation_template_inference,495,0.9111111111111111,0.9656565656565657
+Mild Weighting,original_valid_label,7753,0.7381658712756353,0.931897330065781
+Square Root Weighting,formation_template_inference,495,0.9151515151515152,0.9676767676767677
+Square Root Weighting,original_valid_label,7753,0.7353282600283761,0.9325422417128854
+Balanced Weighting,formation_template_inference,495,0.9090909090909091,0.9616161616161616
+Balanced Weighting,original_valid_label,7753,0.7315877724751709,0.9293176834773637

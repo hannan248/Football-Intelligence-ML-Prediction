@@ -1,0 +1,23 @@
+match_id,team_id,team_name,player_id,player_name,match_date,actual_position,predicted_position,model_probability,correct_prediction,most_influential_feature
+108996,89,Atlético Madrid,3789,Jan Oblak,2026-11-08 00:00:00,GK,GK,0.9999496034684198,True,historical_position_GK_rate
+108996,89,Atlético Madrid,3796,Koke,2026-11-08 00:00:00,CM,CM,0.38034603662817534,True,historical_position_CM_rate
+108996,89,Atlético Madrid,5244,Marcos Llorente,2026-11-08 00:00:00,RB,RB,0.7657381779198377,True,historical_position_RB_rate
+108996,89,Atlético Madrid,5971,Alejandro Grimaldo,2026-11-08 00:00:00,LB,LB,0.927495912639521,True,historical_position_LB_rate
+108996,89,Atlético Madrid,6512,Dávid Hancko,2026-11-08 00:00:00,CB,CB,0.7281688904435344,True,historical_position_CB_rate
+108996,89,Atlético Madrid,7663,Lee Kang-In,2026-11-08 00:00:00,CF,CF,0.7144022310695372,True,historical_position_CF_rate
+108996,89,Atlético Madrid,9075,Julián Álvarez,2026-11-08 00:00:00,CF,CF,0.917025634943401,True,historical_position_CF_rate
+108996,89,Atlético Madrid,9248,Pablo Barrios,2026-11-08 00:00:00,CM,CM,0.8538981364180269,True,historical_position_CM_rate
+108996,89,Atlético Madrid,9886,Giuliano Simeone,2026-11-08 00:00:00,RM,RM,0.7205178519491864,True,historical_position_RM_rate
+108996,89,Atlético Madrid,10336,Marc Pubill,2026-11-08 00:00:00,CB,CB,0.7515586592683272,True,historical_position_CB_rate
+108996,89,Atlético Madrid,10448,Álex Baena,2026-11-08 00:00:00,LM,LM,0.6295170833512745,True,historical_position_LM_rate
+108996,96,Barcelona,5035,João Cancelo,2026-11-08 00:00:00,LB,LB,0.8280982045094665,True,historical_position_LB_rate
+108996,96,Barcelona,8491,Pedri,2026-11-08 00:00:00,CM,LM,0.7002585328178627,False,historical_position_LM_rate
+108996,96,Barcelona,9139,Raphinha,2026-11-08 00:00:00,CF,RF,0.5592474510990662,False,historical_position_RF_rate
+108996,96,Barcelona,9310,Anthony Gordon,2026-11-08 00:00:00,LM,LF,0.9310485769614222,False,historical_position_LF_rate
+108996,96,Barcelona,9388,Lamine Yamal,2026-11-08 00:00:00,RM,RF,0.9057589883662294,False,historical_position_RF_rate
+108996,96,Barcelona,9391,Fermín López,2026-11-08 00:00:00,CM,RM,0.4853365478657254,False,historical_position_RM_rate
+108996,96,Barcelona,9567,Pau Cubarsí,2026-11-08 00:00:00,CB,CB,0.9823964978833473,True,historical_position_CB_rate
+108996,96,Barcelona,9942,Gerard Martín,2026-11-08 00:00:00,CB,CB,0.5526401244247182,True,historical_position_CB_rate
+108996,96,Barcelona,10419,Joan García,2026-11-08 00:00:00,GK,GK,0.9999497685384271,True,historical_position_GK_rate
+108996,96,Barcelona,10420,Marc Bernal,2026-11-08 00:00:00,DM,RM,0.5443668174972273,False,historical_position_RM_rate
+108996,96,Barcelona,10743,Brian Fariñas,2026-11-08 00:00:00,RB,RB,0.9371466223363931,True,historical_position_RB_rate

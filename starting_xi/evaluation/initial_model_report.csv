@@ -1,0 +1,2 @@
+model,team_fixtures,avg_correct_players,xi_accuracy,exact_xi_accuracy,at_least_10_correct,at_least_9_correct,classification_accuracy,precision,recall,f1_score
+LightGBM Initial,760,8.272368421052631,0.7520334928229665,0.04736842105263158,0.20526315789473684,0.48026315789473684,0.8293809024134313,0.7520334928229665,0.7593912308249788,0.7556944527916342

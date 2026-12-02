@@ -1,0 +1,19 @@
+split,actual_result,predicted_result,matches
+Test,Away Win,Away Win,43
+Test,Away Win,Draw,0
+Test,Away Win,Home Win,58
+Test,Draw,Away Win,23
+Test,Draw,Draw,0
+Test,Draw,Home Win,70
+Test,Home Win,Away Win,23
+Test,Home Win,Draw,0
+Test,Home Win,Home Win,163
+Recent,Away Win,Away Win,25
+Recent,Away Win,Draw,0
+Recent,Away Win,Home Win,22
+Recent,Draw,Away Win,6
+Recent,Draw,Draw,0
+Recent,Draw,Home Win,29
+Recent,Home Win,Away Win,10
+Recent,Home Win,Draw,0
+Recent,Home Win,Home Win,47
